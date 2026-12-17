@@ -1,2 +1,3 @@
 # ezerkoesz-website
-Ezerkoesz Ventures website — auto-updated by CoS
+
+Parkert 17.12.2026: kun en venteside. Forrige utgave ligger i historikken (commit 6108bc6).
